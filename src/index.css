@@ -1,0 +1,31 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #1f2a37;
+  background: radial-gradient(circle at 20% 20%, #e8f6ff, #f7fffb 55%, #e9fff3);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid #4c8dd8;
+  outline-offset: 2px;
+}
+
+.panel {
+  @apply rounded-3xl bg-surface/90 shadow-soft border border-white/80;
+}
+
+.big-btn {
+  @apply px-5 py-3 text-base md:text-lg font-semibold rounded-2xl transition duration-200;
+}
